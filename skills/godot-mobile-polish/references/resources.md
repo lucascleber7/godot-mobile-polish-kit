@@ -1,0 +1,19 @@
+# Symptom → public resource routing
+
+Candidates only; verify version, license and runtime compatibility. A public repo or free download is not a universal commercial-use license. Do not mass install. The wider [public catalog](../../../PUBLIC_CATALOG.md) is a discovery index, not a dependency manifest.
+
+| Need | Start here | Decision |
+|---|---|---|
+| Uneven terrain and large worlds | [Terrain3D](https://github.com/TokisanGames/Terrain3D), [HTerrain](https://github.com/Zylann/godot_heightmap_plugin), [Godot demos](https://github.com/godotengine/godot-demo-projects), [Godot Voxel](https://github.com/Zylann/godot_voxel) | Choose for renderer and existing terrain, preserve approved geometry |
+| Roads | [Godot Road Generator](https://github.com/TheDuckCow/godot-road-generator) | Verify grade, junctions, actual collision |
+| Vegetation | [Foliage3D](https://github.com/caphindsight/Foliage3D), [Poly Haven](https://polyhaven.com/), [Quaternius](https://quaternius.com/) | Check species scale, licenses, LOD, instancing |
+| Textures and PBR | [ambientCG](https://ambientcg.com/), [Poly Haven](https://polyhaven.com/), [Material Maker](https://github.com/RodZill4/material-maker), [Godot shader demos](https://github.com/gdquest-demos/godot-shaders) | UV density, map types, color-space and coherent lighting |
+| Props and models | [Kenney](https://kenney.nl/assets), [OpenGameArt](https://opengameart.org/), [Blender](https://www.blender.org/), [Blender Skills](https://github.com/arjun988/blender-skills), [Blender docs](https://docs.blender.org/manual/en/latest/) | Verify each asset license; avoid importing packs indiscriminately |
+| Characters, rig, motion | [Mesh2Motion](https://github.com/Mesh2Motion/mesh2motion-app), [GDQuest 3D characters](https://github.com/gdquest-demos/godot-4-3D-Characters), [GodotIK](https://github.com/monxa/GodotIK) | Test motion and poses on a candidate before integration |
+| Godot agent tools | [Godot docs](https://docs.godotengine.org/), [Godot MCP](https://github.com/Coding-Solo/godot-mcp), [Godot agent](https://github.com/aigengame/godot-agent), [Blender Skills](https://github.com/arjun988/blender-skills) | Confirm installed engine API, do not assume MCP works without setup |
+| Mobile performance | [Godot optimization](https://docs.godotengine.org/en/stable/tutorials/performance/optimizing_3d_performance.html), [MultiMesh](https://docs.godotengine.org/en/stable/tutorials/performance/using_multimesh.html), [visibility ranges](https://docs.godotengine.org/en/stable/tutorials/3d/visibility_ranges.html), [background loading](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html), [meshoptimizer](https://github.com/zeux/meshoptimizer), [FrameCheck](https://github.com/lucascleber7/mobile-framecheck) | Diagnose actual bottleneck, compare target-device metrics |
+| Android thermal/pacing | [ADPF](https://developer.android.com/games/optimize/adpf), [Frame Pacing](https://developer.android.com/games/sdk/frame-pacing/) | Verify sustained device performance |
+| Sound and VFX | [Earshot](https://github.com/Leonxlnx/earshot), [Godot Sound Manager](https://github.com/nathanhoad/godot_sound_manager), [Godot VFX demos](https://github.com/Brackeys/vfx-in-godot) | License-check output and measure overdraw/mixing |
+| QA and examples | [Godot QA](https://github.com/youichi-uda/godot-qa), [Godot demo projects](https://github.com/godotengine/godot-demo-projects), [Godot patterns](https://github.com/gdquest-demos/godot-design-patterns) | Test game entry points, not only scripts |
+
+Review [Poly Haven license](https://polyhaven.com/license), [ambientCG license](https://docs.ambientcg.com/license/), [Kenney FAQ](https://kenney.nl/faq), and individual OpenGameArt item terms. Document exact URLs, versions and asset licenses before integrating.
